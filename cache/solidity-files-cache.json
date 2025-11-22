@@ -1,0 +1,113 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Pragati\\testnet-demo\\contracts\\Economicledger1.sol": {
+      "lastModificationDate": 1763757377019,
+      "contentHash": "e95ec214b4273e61bd7d31e89bcb93f1",
+      "sourceName": "contracts/Economicledger1.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "EconomicLedger"
+      ]
+    },
+    "C:\\Users\\Pragati\\testnet-demo\\contracts\\QualityLedger1.sol": {
+      "lastModificationDate": 1763757593685,
+      "contentHash": "fcd42dcfdd4dee254419a8b02c845f83",
+      "sourceName": "contracts/QualityLedger1.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "QualityLedger"
+      ]
+    },
+    "C:\\Users\\Pragati\\testnet-demo\\contracts\\ZKPSubLedger1.sol": {
+      "lastModificationDate": 1763757655945,
+      "contentHash": "d73d564a08f8c476812e91e4aa1ff23e",
+      "sourceName": "contracts/ZKPSubLedger1.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "PaymentAndRouteProofLedger"
+      ]
+    }
+  }
+}
